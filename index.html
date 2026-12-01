@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuéHay · Prueba ¿Qué cocino?</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { padding-bottom: 24px; }
+    .pill { display: inline-block; background: var(--brand-soft); color: var(--brand); font-weight: 700; font-size: .75rem; padding: 4px 10px; border-radius: 999px; margin-top: 8px; }
+    .aviso { background: var(--warn-soft); color: var(--warn); padding: 10px 14px; font-size: .85rem; text-align: center; }
+    .ticket table, .tabla { width: 100%; border-collapse: collapse; font-size: .88rem; }
+    .ticket th, .ticket td, .tabla th, .tabla td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--line); }
+    .ticket th, .tabla th { color: var(--muted); font-weight: 600; font-size: .75rem; }
+    .tabla tr.resaltada td { background: var(--brand-soft); }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+    .kpi strong { display: block; font-size: 1.4rem; margin: 4px 0; color: var(--brand); }
+    .barra { display: grid; grid-template-columns: 110px 1fr 44px; gap: 8px; align-items: center; font-size: .85rem; }
+    .barra .progress { margin: 6px 0; }
+    .instruccion { border-left: 4px solid var(--brand); }
+    .card.elegida { border-color: var(--brand); box-shadow: 0 0 0 2px var(--brand-soft); }
+    .sticky { position: sticky; bottom: 0; background: var(--bg); padding: 10px 0; }
+    details summary { cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div id="aviso" class="aviso" hidden></div>
+  <header class="topbar">
+    <div>
+      <h1>QuéHay</h1>
+      <p class="tagline">Snippet experimental · ¿Qué cocino?</p>
+    </div>
+  </header>
+  <main id="view" class="view"></main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
